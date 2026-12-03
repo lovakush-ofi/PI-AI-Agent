@@ -1,0 +1,7 @@
+.claude/
+CLAUDE.md
+.mcp.json
+.vercel/
+node_modules/
+.DS_Store
+Thumbs.db
